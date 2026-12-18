@@ -1219,7 +1219,7 @@
     "author": "Anthropic",
     "upstream": {
       "url": "https://github.com/anthropics/knowledge-work-plugins.git",
-      "sha": "f25a35d97b8f776bae5361a19172c4d23b7694d6",
+      "sha": "8c4d3998a134409430a7596fff7167de6260ed16",
       "path": "design"
     },
     "components": {
@@ -1279,7 +1279,7 @@
     "author": "Anthropic",
     "upstream": {
       "url": "https://github.com/anthropics/knowledge-work-plugins.git",
-      "sha": "f25a35d97b8f776bae5361a19172c4d23b7694d6",
+      "sha": "8c4d3998a134409430a7596fff7167de6260ed16",
       "path": "engineering"
     },
     "components": {
@@ -1309,7 +1309,7 @@
     "author": "Anthropic",
     "upstream": {
       "url": "https://github.com/anthropics/knowledge-work-plugins.git",
-      "sha": "f25a35d97b8f776bae5361a19172c4d23b7694d6",
+      "sha": "8c4d3998a134409430a7596fff7167de6260ed16",
       "path": "operations"
     },
     "components": {
@@ -1339,7 +1339,7 @@
     "author": "Anthropic",
     "upstream": {
       "url": "https://github.com/anthropics/knowledge-work-plugins.git",
-      "sha": "f25a35d97b8f776bae5361a19172c4d23b7694d6",
+      "sha": "8c4d3998a134409430a7596fff7167de6260ed16",
       "path": "product-management"
     },
     "components": {
